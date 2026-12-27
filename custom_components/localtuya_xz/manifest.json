@@ -1,6 +1,6 @@
 {
-  "domain": "localtuya",
-  "name": "Local Tuya",
+  "domain": "localtuya_xz",
+  "name": "Local Tuya XZ",
   "codeowners": [],
   "config_flow": true,
   "dependencies": [],
